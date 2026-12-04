@@ -285,6 +285,24 @@ body.co>*:not(#bg):not(#checkout):not(script){display:none!important}
 .ok{margin-top:20px;color:#fff8f0;font-family:var(--sans)}.ok b{font:700 24px var(--serif);color:#f0d38f}.ok p{line-height:1.6}
 .ok pre{white-space:pre-wrap;word-break:break-word;font:14px/1.55 var(--sans);background:rgba(255,250,245,.95);color:#3b2228;border-radius:12px;padding:14px}
 .empty{text-align:center;font-size:18px}
+@media(max-width:1024px){
+ .grid{grid-template-columns:repeat(3,1fr);gap:16px}
+ .info h3{font-size:19px}.info p{font-size:12.5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+ .pr{font-size:20px}
+}
+@media(max-width:700px){
+ .grid{grid-template-columns:repeat(2,1fr);gap:12px}
+ .card img{border-radius:12px}
+ .info{padding:8px 2px 4px}
+ .info .tg{font-size:9px;letter-spacing:1px}
+ .info h3{font-size:16px;line-height:1.15}
+ .info p{font-size:11.5px;line-height:1.4;-webkit-line-clamp:2;margin-bottom:6px}
+ .pick{font-size:13px;padding:8px 12px;margin-bottom:6px}
+ .buy{flex-direction:column;align-items:stretch;gap:6px}
+ .pr{font-size:18px}
+ .add{padding:9px 10px;font-size:11px;width:100%}
+}
+@media(max-width:560px){.grid{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
