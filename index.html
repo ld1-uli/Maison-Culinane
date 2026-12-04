@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-theme="dark">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="light">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Maison Culinane Parfums — L’art de la senteur · Dakar</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -9,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Great+Vibes&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--wine:#6a1530;--wine2:#4a0d21;--gold:#b8893a;--gold2:#d9b36a;--sand:#f4e6da;--cream:#fbf4ec;--ink:#3b2228;--mute:#8a6f6a;--card:#fffaf5;--line:#e6d3c3;--serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;--sans:'Jost',system-ui,sans-serif;--script:'Great Vibes','Brush Script MT',cursive;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--wine:#e7b3c2;--wine2:#2a0f18;--sand:#2a1d1c;--cream:#1d1415;--ink:#f3e6df;--mute:#bda79f;--card:#27191b;--line:#3c2b2a;color-scheme:dark}}
+
 html{scroll-padding-top:calc(70px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
 *{box-sizing:border-box}
 body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans)}
@@ -26,7 +27,7 @@ nav{display:flex;gap:26px;font-size:13px;letter-spacing:1.5px;text-transform:upp
 nav a:hover{color:var(--gold)}
 @media(max-width:700px){nav{display:none}.brand b{font-size:17px}}
 .cartbtn{background:var(--wine);color:#fff;border:0;border-radius:99px;padding:10px 18px;font:500 13px var(--sans);letter-spacing:1px;cursor:pointer}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .cartbtn{background:var(--gold);color:#2a1218}}
+
 .hero{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center;padding:44px 5vw;max-width:1200px;margin:auto}
 @media(max-width:820px){.hero{grid-template-columns:1fr;text-align:center}}
 .hero small{color:var(--gold);letter-spacing:5px;text-transform:uppercase;font-size:12px;font-weight:500}
@@ -38,7 +39,7 @@ nav a:hover{color:var(--gold)}
 @media(max-width:820px){.btns{justify-content:center}}
 .b1,.b2{border-radius:99px;padding:14px 28px;font:500 13px var(--sans);letter-spacing:2px;text-transform:uppercase;cursor:pointer;border:1px solid var(--wine)}
 .b1{background:var(--wine);color:#fff}.b2{color:var(--wine)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .b1{background:var(--gold);color:#2a1218;border-color:var(--gold)}}
+
 .frame{border-radius:200px 200px 18px 18px;overflow:hidden;border:2px solid var(--gold2);box-shadow:0 20px 50px rgba(106,21,48,.22);max-width:460px;margin:auto;width:100%}
 .frame img{display:block;width:100%;height:auto}
 .strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));background:var(--sand);border-block:1px solid var(--line);text-align:center}
@@ -52,7 +53,7 @@ section{padding:54px 5vw;max-width:1240px;margin:auto}
 .chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:28px}
 .chip{border:1px solid var(--gold);background:transparent;color:var(--wine);border-radius:99px;padding:9px 18px;font:500 12px var(--sans);letter-spacing:1.5px;text-transform:uppercase;cursor:pointer}
 .chip.on{background:var(--wine);color:#fff;border-color:var(--wine)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .chip{color:var(--ink)}:root:not([data-theme="light"]) .chip.on{background:var(--gold);color:#2a1218;border-color:var(--gold)}}
+
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px;align-items:start}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
 .card img{display:block;width:100%;height:auto;cursor:zoom-in}
@@ -64,7 +65,7 @@ select{width:100%;padding:10px;border:1px solid var(--line);border-radius:10px;b
 .buy{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .pr{font:700 24px var(--serif);color:var(--wine)}.pr small{font:500 12px var(--sans)}
 .add{background:var(--wine);color:#fff;border:0;border-radius:99px;padding:10px 18px;font:500 12px var(--sans);letter-spacing:1px;text-transform:uppercase;cursor:pointer}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .add{background:var(--gold);color:#2a1218}}
+
 .tags{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:900px;margin:auto}
 .tags span{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:7px 14px;font-size:13px}
 .tags span:before{content:"❦ ";color:var(--gold)}
@@ -94,7 +95,7 @@ footer small{letter-spacing:4px;text-transform:uppercase;color:var(--gold2);font
 #lb.on{display:flex}#lb img{max-width:100%;max-height:100%;border-radius:10px}
 .hero{display:flex;justify-content:center;align-items:center;max-width:none;margin:0;padding:70px 5vw;background-size:cover;background-position:center;position:relative;text-align:center;min-height:560px}
 .hero:before{content:"";position:absolute;inset:0;background:rgba(251,244,236,.8)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .hero:before{background:rgba(29,20,21,.84)}}
+
 .hbox{position:relative;max-width:660px}
 .hero h1{font-size:clamp(32px,5.4vw,54px);line-height:1.08}
 .hero p{margin:14px auto 0;max-width:none;color:var(--ink);font-size:16.5px}
@@ -108,7 +109,7 @@ footer small{letter-spacing:4px;text-transform:uppercase;color:var(--gold2);font
 header{background:rgba(255,250,245,.92);backdrop-filter:blur(8px)}
 .strip{background:rgba(244,230,218,.88)}
 section{background:rgba(255,250,245,.86);backdrop-filter:blur(3px);border-radius:24px;margin:26px auto;width:calc(100% - 6vw)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) #bg:after{background:rgba(20,10,12,.35)}:root:not([data-theme="light"]) .hbox,:root:not([data-theme="light"]) section,:root:not([data-theme="light"]) header{background:rgba(29,20,21,.86)}:root:not([data-theme="light"]) .strip{background:rgba(42,29,28,.9)}}
+
 section{background:none;backdrop-filter:none;border-radius:0;width:auto;margin:0 auto}
 .card{background:none;border:0;overflow:visible}
 .card img{border-radius:16px;box-shadow:0 12px 32px rgba(60,20,30,.28)}
@@ -120,7 +121,7 @@ section{background:none;backdrop-filter:none;border-radius:0;width:auto;margin:0
 .chip{background:rgba(255,250,245,.8)}
 .chip.on{background:var(--wine)}
 #bg:after{background:rgba(251,244,236,.2)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) section{background:none}:root:not([data-theme="light"]) .chip{background:rgba(29,20,21,.8)}:root:not([data-theme="light"]) .chip.on{background:var(--gold)}}
+
 .info,.sh,.steps div{text-shadow:1px 1px 0 var(--cream),-1px -1px 0 var(--cream),1px -1px 0 var(--cream),-1px 1px 0 var(--cream),2px 0px 0 var(--cream),-2px 0px 0 var(--cream),0px 2px 0 var(--cream),0px -2px 0 var(--cream),0 0 8px var(--cream),0 0 16px var(--cream),0 0 26px var(--cream),0 0 36px var(--cream)}
 .sh h2,.info h3,.steps h3,.steps b{-webkit-text-stroke:5px var(--cream);paint-order:stroke fill}
 .info p,.info .tg,.steps p,.sh .sc,.pr{-webkit-text-stroke:3px var(--cream);paint-order:stroke fill}
@@ -128,7 +129,7 @@ section{background:none;backdrop-filter:none;border-radius:0;width:auto;margin:0
 .info .tg,.steps b{color:#8a5f1c}
 .info p,.steps p{color:var(--ink);font-weight:500}
 #bg:after{background:rgba(251,244,236,.28)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .info .tg,:root:not([data-theme="light"]) .steps b{color:var(--gold2)}:root:not([data-theme="light"]) #bg:after{background:rgba(20,10,12,.4)}}
+
 .tags span,:root:not([data-theme="light"]) .tags span{background:#f7b9cc;color:#111;border:1px solid #111;font-weight:600;text-shadow:none;-webkit-text-stroke:0}
 .tags span:before{color:#111}
 .hbox,:root:not([data-theme="light"]) .hbox{background:none;border:0;backdrop-filter:none;border-radius:0;padding:0}
@@ -155,7 +156,7 @@ section{background:none;backdrop-filter:none;border-radius:0;width:auto;margin:0
 .pick i{font-style:normal;color:var(--gold);font-size:20px}
 .pick.on{border-style:solid;background:var(--wine);color:#fff}
 .pick.on span:before{content:"✓ "}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .pp{color:var(--ink)}:root:not([data-theme="light"]) .pp:hover,:root:not([data-theme="light"]) .pp.sel{background:var(--gold);color:#2a1218}:root:not([data-theme="light"]) .pick{background:rgba(29,20,21,.9);color:var(--ink)}:root:not([data-theme="light"]) .pick.on{background:var(--gold);color:#2a1218}}
+
 nav{display:none}
 header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:8px 4vw}
 .brand{justify-self:center}
@@ -184,7 +185,7 @@ header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;paddin
  .top{font-size:10px;letter-spacing:1px}
 }
 @media(max-width:560px){.grid{grid-template-columns:1fr}.btns a{flex:1 1 100%;text-align:center}.hero{padding:30px 5vw 40px}}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) #tabs{background:rgba(29,20,21,.96)}:root:not([data-theme="light"]) .burger{color:var(--ink)}:root:not([data-theme="light"]) #menu a,:root:not([data-theme="light"]) #tabs a{color:var(--ink)}}
+
 header{top:calc(env(safe-area-inset-top,0px) + 8px);margin:8px 3vw 0;border:1px solid var(--line);border-radius:45px;box-shadow:0 10px 30px rgba(60,20,30,.18);padding:8px 14px;background:rgba(255,250,245,.9)}
 .top{margin-bottom:0}
 @media(max-width:700px){
@@ -196,7 +197,7 @@ header{top:calc(env(safe-area-inset-top,0px) + 8px);margin:8px 3vw 0;border:1px 
  .bub svg{width:26px;height:26px}
  body{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}
 }
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) header{background:rgba(29,20,21,.9)}:root:not([data-theme="light"]) #tabs .home{color:#f78fb3}}
+
 .brand img{width:48px;height:48px;object-fit:cover;border-radius:50%;border:1.5px solid var(--gold);box-shadow:0 3px 10px rgba(60,20,30,.2)}
 #up{position:fixed;right:16px;bottom:24px;width:56px;height:56px;border-radius:50%;border:0;padding:0;background:var(--card);box-shadow:0 8px 22px rgba(60,20,30,.3);z-index:6;cursor:pointer;opacity:0;transform:translateY(20px) scale(.8);pointer-events:none;transition:opacity .25s,transform .25s,background .25s}
 #up.show{opacity:1;transform:none;pointer-events:auto}
@@ -206,7 +207,7 @@ header{top:calc(env(safe-area-inset-top,0px) + 8px);margin:8px 3vw 0;border:1px 
 #up .ar{fill:none;stroke:var(--wine);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
 #up.end{background:#c13b6a}#up.end .ar{stroke:#fff}#up.end .pg{stroke:#fff}
 @media(max-width:700px){#up{bottom:calc(104px + env(safe-area-inset-bottom,0px))}}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) #up .ar{stroke:var(--ink)}}
+
 header,:root:not([data-theme="light"]) header{border:0;box-shadow:none;background:transparent;backdrop-filter:none;transition:background .25s}
 header.sc,:root:not([data-theme="light"]) header.sc{background:rgba(255,250,245,.93);backdrop-filter:blur(8px)}
 :root:not([data-theme="light"]) header.sc{background:rgba(29,20,21,.93)}
@@ -214,6 +215,46 @@ header .brand b,header .brand small{text-shadow:1px 1px 0 var(--cream),-1px -1px
 header.sc .brand b,header.sc .brand small{text-shadow:none;-webkit-text-stroke:0}
 .burger,.cartbtn{background:var(--card)}
 .cartbtn{color:var(--wine)}
+:root{color-scheme:light}
+.strip{background:none;border:0}
+.strip div{color:var(--wine);font-weight:600;text-shadow:1px 1px 0 var(--cream),-1px -1px 0 var(--cream),1px -1px 0 var(--cream),-1px 1px 0 var(--cream),2px 0px 0 var(--cream),-2px 0px 0 var(--cream),0px 2px 0 var(--cream),0px -2px 0 var(--cream),0 0 8px var(--cream),0 0 16px var(--cream),0 0 26px var(--cream);-webkit-text-stroke:3px var(--cream);paint-order:stroke fill}
+.strip i{color:#8a5f1c}
+.chip{background:transparent}
+.chip.on{background:var(--wine)}
+.pick{background:transparent}
+.pick.on{background:var(--wine)}
+*{text-shadow:none!important;-webkit-text-stroke:0!important}
+#bg:after{display:none!important}
+.hbox>*:not(.btns),.sh,.info,.steps div,.strip div{background:rgba(0,0,0,.2);border-radius:14px}
+.hbox>*:not(.btns){padding:8px 14px;width:fit-content;max-width:100%;margin-left:auto;margin-right:auto}
+.hbox p{margin-top:10px}
+.sh{padding:10px 18px;width:fit-content;max-width:100%;margin-left:auto;margin-right:auto}
+.info{padding:12px 14px;margin-top:8px}
+.strip div{margin:8px}
+.hbox small{display:block;letter-spacing:3px;font-size:11px}
+.hbox>*:not(.btns),.sh,.info,.steps div,.strip div{background:none!important;border-radius:0;padding:0;width:auto}
+.hbox>*:not(.btns){margin-left:auto;margin-right:auto}
+.hbox p{margin-top:12px}
+.info{padding:12px 4px 6px}
+.strip div{margin:0;padding:18px 10px}
+#bg:after{display:block!important;background:rgba(0,0,0,.2)!important}
+html[data-theme="dark"] #bg:after{background:rgba(0,0,0,.48)!important}
+html[data-theme="light"] #bg:after{background:rgba(251,244,236,.74)!important}
+html[data-theme="dark"] .hbox h1,html[data-theme="dark"] .hbox p,html[data-theme="dark"] .hbox .sc,html[data-theme="dark"] .sh h2,html[data-theme="dark"] .info h3,html[data-theme="dark"] .info p,html[data-theme="dark"] .pr,html[data-theme="dark"] .pr small,html[data-theme="dark"] .steps h3,html[data-theme="dark"] .steps p,html[data-theme="dark"] .strip div,html[data-theme="dark"] header .brand b{color:#fff8f0!important}
+html[data-theme="dark"] .hbox small,html[data-theme="dark"] .sh .sc,html[data-theme="dark"] .info .tg,html[data-theme="dark"] .steps b,html[data-theme="dark"] .strip i,html[data-theme="dark"] header .brand small{color:#f0d38f!important}
+html[data-theme="dark"] .chip:not(.on){color:#fff8f0!important;border-color:#f0d38f}
+html[data-theme="dark"] .pick:not(.on){color:#fff8f0!important;border-color:#f0d38f}
+html[data-theme="dark"] .pick i{color:#f0d38f}
+html[data-theme="dark"] .b2{color:#fff8f0!important;border-color:#fff8f0}
+html[data-theme="dark"] .sh h2:after{color:#f0d38f}
+.hr{display:flex;gap:8px;justify-self:end;align-items:center}
+.theme{width:46px;height:46px;border-radius:50%;background:var(--card);color:var(--wine);border:1px solid var(--gold);display:grid;place-items:center;cursor:pointer;padding:0}
+.theme svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.theme .sun{display:none}
+html[data-theme="dark"] .theme .sun{display:block}
+html[data-theme="dark"] .theme .moon{display:none}
+header{position:static!important}
+html{scroll-padding-top:0}
 </style>
 </head>
 <body>
@@ -222,7 +263,7 @@ header.sc .brand b,header.sc .brand small{text-shadow:none;-webkit-text-stroke:0
 <header>
   <button class="burger" aria-label="Menu" onclick="openMenu()"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
   <a class="brand" href="#top"><img src="data:image/jpeg;base64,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" alt="MC"><div><b>Maison Culinane</b><small>Parfums</small></div></a>
-  <button class="cartbtn" aria-label="Panier" onclick="openCart()"><svg viewBox="0 0 24 24"><path d="M3 4h3l2.5 11h10L21 7H7"/><circle cx="10" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg><span class="badge" id="n">0</span></button>
+  <div class="hr"><button class="cartbtn" aria-label="Panier" onclick="openCart()"><svg viewBox="0 0 24 24"><path d="M3 4h3l2.5 11h10L21 7H7"/><circle cx="10" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg><span class="badge" id="n">0</span></button></div>
 </header>
 
 <div class="hero" id="top">
@@ -296,12 +337,12 @@ var HUI=["Ultra mal","Liquide brun","Kayali marshmallow","Kayali lytchee","La vi
 var MUS=["Lychee","Fruits rouge","Rouge","Rose","Pomme","Candy"];
 // [nom, catégorie, accroche, prix, image, description, senteurs]
 var P=[
-["Huile parfumée 5 ml","Huiles & extraits","Flacon pipette",1500,"huile","Des senteurs qui laissent une empreinte.",HUI],
+["Huile parfumée 5 ml","Huiles & extraits","Flacon pipette",1500,"huile","Une huile parfumée concentrée dans un format compact et pratique de 5 ml. Facile à appliquer et à transporter, elle vous accompagne partout pour vos retouches parfumées au quotidien. Disponible en plusieurs références.",HUI],
 ["Extrait de parfum 20 ml","Huiles & extraits","Longue tenue",2500,"extrait","Un concentré de parfum dans un format pratique, idéal pour celles et ceux qui aiment porter leur fragrance préférée partout. Une sélection de senteurs pour révéler votre personnalité et laisser une belle empreinte.",EXT],
-["Brume parfumée Caramel 130 ml","Brumes","Fraîcheur au quotidien",2250,"brume","Une brume qui reste, une élégance qui se vit.",null],
+["Brume parfumée Caramel 130 ml","Brumes","Fraîcheur au quotidien",2250,"brume","Une brume parfumée au format généreux de 130 ml, idéale pour apporter une touche de fraîcheur et de parfum à votre quotidien.",null],
 ["Musk","Musk","Petit format",2000,"musk","Petit format, grande élégance ! Découvrez nos musks parfumés, faciles à emporter et agréables à intégrer dans votre routine quotidienne. Une petite touche parfumée pour vous accompagner partout.",MUS],
 ["Crème parfumée Bianco 15 ml","Crèmes","Hydrate et adoucit",2500,"bianco","Une crème parfumée qui associe soin et plaisir olfactif. Sa texture crémeuse accompagne votre routine beauté et laisse sur la peau une délicate sensation parfumée.",null],
-["Crème mains Donut Cheese","Crèmes","Bioaqua · 80 g",1500,"mains","Une crème qui prend soin de vos mains. Hydrate en profondeur et laisse une douce fragrance.",null],
+["Crème mains Donut Cheese","Crèmes","Bioaqua · 80 g",1500,"mains","Prenez soin de vos mains avec cette crème hydratante Bioaqua. Son format pratique permet de l’emporter partout pour garder les mains douces au quotidien.",null],
 ["Gamme Clean Girl","Gammes","Coffret",7000,"clean","Une collection pensée pour les amateurs de simplicité et d’élégance. La gamme Clean Girl associe un musk, une crème parfumée et un extrait de parfum à la senteur litchi. Une routine délicate pour accompagner vos journées avec une touche parfumée.",null],
 ["Gamme Ndakarou","Gammes","Coffret complet",8750,"ndak","Une routine parfumée complète pour celles et ceux qui aiment prendre soin d’eux tout en laissant une belle empreinte. La gamme Ndakarou réunit une brume parfumée, un extrait de parfum, une huile parfumée et une crème parfumée. Quatre essentiels pour prolonger votre rituel de douceur et de parfum.",null]];
 var cats=["Tout","Huiles & extraits","Brumes","Musk","Crèmes","Gammes"],cur="Tout",cart=[],sel={},pk=-1;
